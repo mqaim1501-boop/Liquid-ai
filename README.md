@@ -7,7 +7,7 @@ alternative ai client that is fast secure and not blocked by most firewalls
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 [![Platform](https://img.shields.io/badge/platform-Desktop%20%7C%20Web-lightgrey)](#)
 
-**[liquid ai]** is a powerful interface designed to connect with multiple AI backends (OpenAI, Anthropic, Ollama, etc.) while prioritizing speed, privacy, and user experience.
+**[liquid ai]** is a powerful interface designed to connect with meta  AI backends while prioritizing speed, privacy, and user experience.
 
 ---
 
